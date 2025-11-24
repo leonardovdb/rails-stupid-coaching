@@ -1,0 +1,18 @@
+<div class="container mt-5">
+
+  <div class="card mb-4 shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title text-secondary">Your question</h5>
+      <p class="card-text fs-5"><%= @question %></p>
+    </div>
+  </div>
+
+  <div class="card mb-4 shadow-sm bg-warning-subtle">
+    <div class="card-body">
+      <h5 class="card-title text-secondary">Coach’s answer</h5>
+      <p class="card-text fs-5 fw-semibold"><%= @answer %></p>
+    </div>
+  </div>
+
+  <%= link_to "Ask another question", ask_path, class: "btn btn-outline-primary" %>
+</div>
